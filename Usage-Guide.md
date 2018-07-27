@@ -8,7 +8,9 @@ Close Steam.  Really.  This will mess around with Steam's files.
 
 ## Step 3:  Run the tool
 
-Find the tool in Windows Explorer.  Right-click and "run as administrator."  This is only needed if you have Steam installed in a Program Files directory.  Windows SmartScreen will probably not like it.  Click "more info" and then "run anyway" to get the tool started.
+Find the tool in Windows Explorer.  Right-click and "run as administrator."  This is only needed if you have Steam installed in a Program Files directory.  
+
+Windows SmartScreen will probably not like the tool.  Click "more info" and then "run anyway" to get the tool started.
 
 ![More Info](https://i.imgur.com/DmHDZT1.png)  
 
@@ -24,6 +26,12 @@ You can either type in the new location or your can click "Browse..." to get a h
 
 ![Browse for a location](https://i.imgur.com/ri6z7Fm.png)
 
-Once everything is set up to you liking, click "Accept".  If needed, the 
+Once everything is set up to you liking, click "Accept".  If needed, the tool will ask you if you want it to create new directories.  If you say no, the tool will reject all your changes!
 
 ![Accept changes](https://i.imgur.com/Vvn1YGJ.png)
+
+If the tool is successful, it'll let you know and then quit.
+
+## Step 5:  Start Steam
+
+Fire Steam up and verify the new Steam library is working.  Go to Settings > Downloads > Steam Library Folders.  Your new Steam library should be present.
