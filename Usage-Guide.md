@@ -1,0 +1,29 @@
+## Step 1: Download the tool
+
+Download the tool from the [releases](https://github.com/LostDragonist/steam-library-setup-tool/releases) page.  You may need to prod your browser into letting you download it.
+
+## Step 2:  Close Steam
+
+Close Steam.  Really.  This will mess around with Steam's files.
+
+## Step 3:  Run the tool
+
+Find the tool in Windows Explorer.  Right-click and "run as administrator."  This is only needed if you have Steam installed in a Program Files directory.  Windows SmartScreen will probably not like it.  Click "more info" and then "run anyway" to get the tool started.
+
+![More Info](https://i.imgur.com/DmHDZT1.png)  
+
+![Run Anyway](https://i.imgur.com/zDQsNRD.png)
+
+## Step 4: Create a new Steam library
+
+When the tool opens, you'll see the location of Steam and any Steam libraries you already have set up.  To create a new library, click the "Add Row" button.  Note that you can add multiple libraries at once by adding multiple rows.  You can also delete these new rows if you change your mind.
+
+![Initial view and adding a row](https://i.imgur.com/VQOKpR3.png)
+
+You can either type in the new location or your can click "Browse..." to get a handy dialog.  
+
+![Browse for a location](https://i.imgur.com/ri6z7Fm.png)
+
+Once everything is set up to you liking, click "Accept".  If needed, the 
+
+![Accept changes](https://i.imgur.com/Vvn1YGJ.png)
