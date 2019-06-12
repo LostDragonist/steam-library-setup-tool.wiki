@@ -6,6 +6,8 @@ Download the tool from the [releases](https://github.com/LostDragonist/steam-lib
 
 Close Steam.  Really.  This will mess around with Steam's files.
 
+Note that this does not mean clicking the X in the top-right of Steam.  You need to find the Steam icon in the system tray, typically in the bottom-right of Windows.  Right-click that icon and select Exit.
+
 ## Step 3:  Run the tool
 
 Find the tool in Windows Explorer.  Right-click and "run as administrator."  This is only needed if you have Steam installed in a Program Files directory.  
