@@ -1,9 +1,3 @@
-# **WARNING**
-
-If you're on the Steam Beta, this probably won't work right now.  If you're on the normal Steam, this *may* work though odds are low at the moment. The tool will be going through a rewrite this weekend. See [this issue](https://github.com/LostDragonist/steam-library-setup-tool/issues/8) for more details.
-
-# **WARNING**
-
 ## Step 1: Download the tool
 
 Download the tool from the [releases](https://github.com/LostDragonist/steam-library-setup-tool/releases) page.  You may need to prod your browser into letting you download it.
