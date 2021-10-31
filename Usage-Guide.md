@@ -38,4 +38,4 @@ If the tool is successful, it'll let you know and then quit.
 
 Fire Steam up and verify the new Steam library is working.  Go to Settings > Downloads > Steam Library Folders.  Your new Steam library should be present.
 
-![Steam verification](https://i.imgur.com/qDP0CX5.png)
+![Steam verification](https://i.imgur.com/v4kVek5.png)
